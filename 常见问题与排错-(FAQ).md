@@ -62,7 +62,7 @@
 <p><strong>出现原因：</strong>Playwright未能正确找到系统的浏览器。</p>
 <p><strong>解决方案：</strong></p>
 <ol>
-  <li>此问题在[[部署指南]]Wiki中已解答。</li>
+  <li>此问题在[[部署指南#常见排错-faq]]Wiki中已解答。</li>
 </ol>
 <hr>
 
