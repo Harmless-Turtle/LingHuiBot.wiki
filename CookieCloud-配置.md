@@ -4,6 +4,8 @@
 
 <h1 align="center">凌辉Bot CookieCloud 配置指南</h1>
 
+返回主页：[[Home]]
+
 <p>凌辉Bot 使用的 <code>nonebot_plugin_bilichat</code> 插件支持通过 CookieCloud 方式获取用户 Cookie 以登录哔哩哔哩。这可以有效降低因登录状态异常导致的订阅获取失败问题（<strong>解决例如 ERROR 412 或 ERROR 429 问题</strong>）。</p>
 
 <blockquote>
