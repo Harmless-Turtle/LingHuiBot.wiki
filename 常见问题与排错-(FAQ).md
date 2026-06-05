@@ -85,10 +85,10 @@
 </ol>
 
 <h3>终端只停留在uvicron正确启动，Bot进程打印403 Forbidden</h3>
-<p><strong>出现原因：</strong>错误地将协议端的 WS 客户端配置为localhost:port/onebot</p>
+<p><strong>出现原因：</strong>错误地将协议端的 WS 客户端配置为ws:localhost:port/onebot</p>
 <p><strong>解决方案：</strong></p>
 <ol>
-  <li>修改WS客户端为正确的地址：localhost:port/onebot/v11/ws</li>
+  <li>修改WS客户端为正确的地址：ws:localhost:port/onebot/v11/ws</li>
 </ol>
 
 <h3>凌辉Bot在运行中途，无人工操作，出现WebSocket for Bot <Bot的QQ号> closed by peer</h3>
@@ -108,10 +108,9 @@
 <p><strong>出现原因：</strong> 未正确安装或启动 <code>meme-generator-rs</code> 本地服务。</p>
 <p><strong>解决方案：</strong></p>
 <ol>
-  <li>请参考Releases页面，确保已下载并运行了 meme-generator-rs。</li>
+  <li>请参考<a href="https://github.com/Harmless-Turtle/LingHuiBot/releases/tag/LingHuiBot" target="_blank">Releases</a>页面，确保已下载并运行了 meme-generator-rs。</li>
   <li>检查其默认 API 端口是否被占用。</li>
 </ol>
-[Releases](https://github.com/Harmless-Turtle/LingHuiBot/releases/tag/LingHuiBot)
 <hr>
 
 <h3>插件 <code>nonebot_plugin_bilichat</code>提示获取token失败</h3>
