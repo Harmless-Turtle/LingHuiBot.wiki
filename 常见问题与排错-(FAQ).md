@@ -108,9 +108,10 @@
 <p><strong>出现原因：</strong> 未正确安装或启动 <code>meme-generator-rs</code> 本地服务。</p>
 <p><strong>解决方案：</strong></p>
 <ol>
-  <li>请参考Realase页面，确保已下载并运行了 meme-generator-rs。</li>
+  <li>请参考Releases页面，确保已下载并运行了 meme-generator-rs。</li>
   <li>检查其默认 API 端口是否被占用。</li>
 </ol>
+[Releases](https://github.com/Harmless-Turtle/LingHuiBot/releases/tag/LingHuiBot)
 <hr>
 
 <h3>插件 <code>nonebot_plugin_bilichat</code>提示获取token失败</h3>
