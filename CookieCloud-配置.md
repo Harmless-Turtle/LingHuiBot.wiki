@@ -74,3 +74,4 @@
 
 <p>如果以上信息核对无误，即意味着您已经成功配置了 CookieCloud！现在凌辉Bot的bilichat插件已经可以使用 CookieCloud 稳定获取用户 Cookie 了。</p>
 <p>如遇更详细的问题或疑难解答，请联系开发者解决。</p>
+<p>或者可以前往[[常见问题与排错-(FAQ)#插件-nonebot_plugin_bilichat提示获取token失败]]尝试获取你的问题。
