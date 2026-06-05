@@ -113,8 +113,20 @@
 </ol>
 <hr>
 
+<h3>插件 <code>nonebot_plugin_bilichat</code>提示获取token失败</h3>
+<p><strong>出现原因：</strong><code>uvicorn</code>进程未正确启动或正确启动但没有从浏览器更新token</p>
+<p><strong>解决方案：</strong></p>
+<ol>
+  <li>确保<code>uvicorn</code>进程存活</li>
+  <li>打开<strong><code>登陆过bilibili且安装了cookiecloud</code></strong>的浏览器</li>
+  <li>确保cookiecloud上传到服务器地址指定为localhost:port，其中port为你设定的端口，若没有个性化设置，则端口号默认为23333</li>
+  <li>单击<code>cookiecloud插件</code>的<code>手动同步</code>或者<code>测试</code>，此时插件可能会提示<code>测试失败，请检查填写的信息是否正确</code>，请无视它。并打开<code>uvicorn</code>确认是否打印了一条<code>200 OK</code>的日志。</li>
+  <li>打开路径<code>.\LingHuiBot\src\plugins\cookiecloud</code>，确保其中存在文件夹<code>data</code>，并且其中存在一个json文件，这个json文件的名称应是你在<code>cookicloud插件配置的token</code>。里面的内容是你的<code>浏览器cookie</code>。</li>
 
-<!-- ==================== 分类模板结束 ==================== -->
+<blockquote>警告！这个文件包含了你<strong>浏览器内所有的cookie</strong>。为了确保你的账号与数据安全，请<strong>确保你不会把这个文件上传到任何地方。</strong>
+</blockquote>
+</ol>
+<hr>
 
 
 <h2>仍未解决？</h2>
