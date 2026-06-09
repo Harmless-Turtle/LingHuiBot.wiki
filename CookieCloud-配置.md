@@ -10,7 +10,7 @@
 
 <blockquote>
   <p><strong>⚠️ 警告：实验性功能！</strong><br>
-  应用请注意可能的环境损坏风险！此功能会在本地运行一个 Uvicorn 服务器，相关代码位于 <code>src/plugins/cookiecloud</code> 目录。<br>
+  应用此功能时，请注意可能的环境损坏风险。此功能会在本地运行一个 Uvicorn 服务器，相关代码位于 <code>src/plugins/cookiecloud</code> 目录。<br>
   <strong>本教程默认您已经成功将凌辉Bot运行于您的服务器中。</strong></p>
 </blockquote>
 
