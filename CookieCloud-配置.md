@@ -75,10 +75,9 @@
 <p>如遇更详细的问题或疑难解答，请联系开发者解决。</p>
 <p>或者可以前往[[常见问题与排错-(FAQ)#插件-nonebot_plugin_bilichat提示获取token失败]]尝试获取你的问题。
 
-
 <h2>为什么要配置CookieCloud，配置它有什么好处？</h2>
 <h3> 1. 了解 <code>CookieCloud</code> 与 <code>nonebot_plugin_bilichat 插件</code></h3>
-<p>凌辉 Bot 的<code>Bilibili订阅</code>依赖于<code>nonebot_plugin_bilichat</code>插件，其所支持使用的CookieCloud Cookie功能本质上是让凌辉 Bot 获取到真实用户的 Cookie。</p>
+<p>凌辉 Bot 的<code>Bilibili订阅</code>依赖于<code>nonebot_plugin_bilichat</code>插件，其支持的<code>通过 CookieCloud 获取Cookie</code>功能，本质上是让凌辉 Bot <strong>获取到真实用户的 Cookie</strong>。</p>
 <h3> 2. 插件允许扫码登录，为什么我仍要花时间去部署CookieCloud？</h3>
 <p>扫码登录产生的 Cookie 缺乏完整的浏览器环境特征，极易被服务器判定为异常请求，导致短时间内触发 HTTP 412 (Precondition Failed) 或 429 (Too Many Requests) 错误。而 CookieCloud 的作用是直接将您浏览器中真实、活跃的 Cookie 同步给 Bot。由于这些 Cookie 伴随着真实的浏览行为和完整的环境上下文，其存活时间和请求合法性远高于扫码获取的 Cookie。这个表格详细展示了两者之间的区别以及Cookie存活时间对比：</p>
 <table>
@@ -87,7 +86,6 @@
       <th>对比维度</th>
       <th>使用扫码登录获取的Cookie</th>
       <th>使用CookieCloud获取的Cookie</th>
-    </tr>
   </thead>
   <tbody>
     <tr>
@@ -104,4 +102,4 @@
 </table>
 <blockquote>以上参数均在海龟的电脑上进行测试，具体过期时长可能由于具体的计算机系统或bilibili账户权重不同而导致Cookie有效期不一致。</blockquote>
 <h3> 3.总结</h3>
-<p>综合来看，配置 CookieCloud 是对于凌辉 Bot 的<code>bilibili订阅</code>功能的必要操作，它保障了该功能可以稳定、长效地运行于系统中。</p>
+<p>综合来看，配置 CookieCloud 是对保障凌辉 Bot <code>Bilibili 订阅功能</code>稳定、长效运行的必要操作，它保障了该功能可以稳定、长效地运行于系统中。</p>
