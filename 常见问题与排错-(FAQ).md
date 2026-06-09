@@ -125,6 +125,7 @@
 </ol>
 <blockquote>警告！这个文件包含了你<strong>浏览器内所有的cookie</strong>。为了确保你的账号与数据安全，请<strong>确保你不会把这个文件上传到任何地方。</strong>
 </blockquote>
+<p>快速返回：[[CookieCloud-配置#4-重启凌辉bot并验证]]</p>
 <hr>
 
 
