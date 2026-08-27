@@ -138,6 +138,8 @@
 <p>下载链接：<a href="https://download.visualstudio.microsoft.com/download/pr/ebdab8e5-1d7b-4d9f-a11b-cbb1720c3b12/843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C/VC_redist.x64.exe" target="_blank">VC++ 16.0</a>
 <br>
 或者从<a href="https://github.com/Harmless-Turtle/LingHuiBot/releases/tag/LingHuiBot" target="_blank">Releases</a>下载。
+<strong>
+<br>注意：Releases中只提供x64架构系统的安装包，如需要其他系统架构的安装包，请使用链接进入Microsoft官方网站下载</strong>
 </p>
 
 <h2>仍未解决？</h2>
