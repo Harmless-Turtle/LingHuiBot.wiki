@@ -128,6 +128,17 @@
 <p>快速返回：[[CookieCloud-配置#4-重启凌辉bot并验证]]</p>
 <hr>
 
+<h3>表情包制作功能在运行时直接推出了NoneBot进程，即无报错退出</h3>
+<p>注意：此问题仅在Windows操作系统下成功复现。如果在Linux下复现，请从网上查阅有关资料。</p>
+<p><strong>出现原因：</strong>VC++版本落伍于<code>meme-generator-rs</code>所需要的DLL版本</p>
+<p><strong>解决方案：</strong></p>
+<ol>
+  <li>更新您的VC++版本至VC++ 16.0，如果已安装，请重新下载一次安装包，并选择<code>修复</code>功能以重新下载所需DLL</li>
+</ol>
+<p>下载链接：<a href="https://download.visualstudio.microsoft.com/download/pr/ebdab8e5-1d7b-4d9f-a11b-cbb1720c3b12/843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C/VC_redist.x64.exe" target="_blank">VC++ 16.0</a>
+<br>
+或者从<a href="https://github.com/Harmless-Turtle/LingHuiBot/releases/tag/LingHuiBot" target="_blank">Releases</a>下载。
+</p>
 
 <h2>仍未解决？</h2>
 <p>如果你在本页未能找到你的问题，或者按照方案尝试后仍未解决，请前往 <a href="https://github.com/Harmless-Turtle/LingHuiBot/issues">GitHub Issues</a> 提交你的问题。</p>
