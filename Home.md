@@ -13,6 +13,7 @@
 
 如果你只想把凌辉 Bot 跑在自己的服务器上，建议按以下顺序阅读：<br>
 [[部署指南]]：手把手教你配置环境、安装依赖、连接第三方QQ客户端。<br>
+[部署指南-Docker](https://github.com/Harmless-Turtle/LingHuiBot/wiki/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97#%E5%87%8C%E8%BE%89bot%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97-docker%E5%AE%B9%E5%99%A8%E5%8C%96)：通过Docker快速部署凌辉Bot。<br>
 [[CookieCloud 配置]]：解决 BiliBili 订阅频繁报错 (412/429) 的专属方案。<br>
 [[常见问题与排错 (FAQ)]]：部署过程中踩坑了？先来这里找找答案。<br>
 
